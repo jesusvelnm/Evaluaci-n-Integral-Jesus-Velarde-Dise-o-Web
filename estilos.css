@@ -1,0 +1,13 @@
+body {
+  background-color: #111;
+  color: #eee;
+}
+
+h2, h4 {
+  color: #e50914;
+}
+
+.card {
+  background-color: #1c1c1c;
+  color: white;
+}
